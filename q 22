@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    float cp, sp, per;
+
+    scanf("%f %f", &cp, &sp);
+
+    if(sp > cp) {
+        per = ((sp-cp)/cp)*100;
+        printf("Profit %g%%", per);
+    }
+    else if(sp < cp) {
+        per = ((cp-sp)/cp)*100;
+        printf("Loss %g%%", per);
+    }
+    else {
+        printf("No Profit No Loss");
+    }
+
+    return 0;
+}
